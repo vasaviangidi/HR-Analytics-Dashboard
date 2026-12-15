@@ -1,0 +1,33 @@
+# HR Analytics Dashboard
+
+## Project Overview
+Developed an interactive HR Analytics Dashboard using Microsoft Power BI to analyze employee data and understand workforce trends.
+
+## Objectives
+- Analyze employee headcount and attrition.
+- Identify department-wise employee trends.
+- Understand employee demographics.
+- Explore job satisfaction and workforce distribution.
+
+## Tools & Technologies
+- Microsoft Power BI
+- Power Query
+- DAX
+- Excel
+
+## Key Features
+- Interactive KPI cards
+- Department-wise analysis
+- Employee demographic analysis
+- Attrition analysis
+- Interactive filters and charts
+
+## Skills Demonstrated
+Data Cleaning, Data Transformation, Data Visualization, DAX, Dashboard Development, and Data Analysis.
+
+## Project Files
+- HR_Analytics_Dashboard.pbix – Power BI dashboard file.
+- HR_Dashboard.png – Dashboard preview.
+- Dataset – Source data (if included).
+
+*Note: Update this description to match the analyses and visuals actually present in your dashboard.*
